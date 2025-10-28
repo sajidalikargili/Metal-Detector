@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+<item android:id="@+id/metal_detector"
+    android:icon="@drawable/metal"
+    android:title="Metal Detector"
+    />
+    <item android:id="@+id/history_detector"
+        android:title="History Detector"
+        android:icon="@drawable/history"
+        />
+</menu>

@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.MetalDetector" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <item name="colorPrimaryVariant">@color/water_color</item>
+        <item name="android:colorPrimary">@color/water_color</item>
+        <item name="colorAccent">@color/water_color</item>
+        <item name="colorSecondary">@color/water_color</item>
+        <item name="colorSecondaryVariant">@color/water_color</item>
+        <item name="android:statusBarColor">@color/water_color</item>
+    </style>
+
+    <style name="Theme.MetalDetector" parent="Base.Theme.MetalDetector" />
+</resources>
